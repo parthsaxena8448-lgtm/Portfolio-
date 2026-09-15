@@ -43,11 +43,11 @@ Enthusiastic and detail-oriented Software Engineer with a strong foundation in J
 
 ## 📫 Connect with Me
 
-* **Email:** parthsaxena8448@gmail.com[cite: 1]
-* **Phone:** +91 9198192313[cite: 1]
-* **LinkedIn:** [Parth Saxena](https://www.linkedin.com/in/parth-saxena-a131a1217/)[cite: 1]
-* **GitHub:** [parthsaxena8448-lgtm](https://github.com/parthsaxena8448-lgtm)[cite: 1]
-* **LeetCode:** [parthsaxena4](https://leetcode.com/u/parthsaxena4/)[cite: 1]
+* **Email:** parthsaxena8448@gmail.com
+* **Phone:** +91 9198192313
+* **LinkedIn:** [Parth Saxena](https://www.linkedin.com/in/parth-saxena-a131a1217/)
+* **GitHub:** [parthsaxena8448-lgtm](https://github.com/parthsaxena8448-lgtm)
+* **LeetCode:** [parthsaxena4](https://leetcode.com/u/parthsaxena4/)
 
 ---
 *&copy; 2026 Parth Saxena. All rights reserved.*
